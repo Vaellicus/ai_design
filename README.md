@@ -131,3 +131,15 @@ Available tasks:
 
 - **Blender: Run active script** (runs the currently open Python file)
 - **Blender: Run sample sphere script** (creates a 10 mm radius sphere at origin)
+
+## Project planning docs
+
+Project planning and learning documents are now organized under:
+
+- [`docs/project_bootstrap/`](docs/project_bootstrap/)
+
+Recommended starting points:
+
+- [`docs/project_bootstrap/README.md`](docs/project_bootstrap/README.md)
+- [`docs/project_bootstrap/FIRST_WEEK_ACTIONPLAN.md`](docs/project_bootstrap/FIRST_WEEK_ACTIONPLAN.md)
+- [`docs/project_bootstrap/INDEX.md`](docs/project_bootstrap/INDEX.md)
