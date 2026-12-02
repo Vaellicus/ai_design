@@ -143,3 +143,19 @@ Recommended starting points:
 - [`docs/project_bootstrap/README.md`](docs/project_bootstrap/README.md)
 - [`docs/project_bootstrap/FIRST_WEEK_ACTIONPLAN.md`](docs/project_bootstrap/FIRST_WEEK_ACTIONPLAN.md)
 - [`docs/project_bootstrap/INDEX.md`](docs/project_bootstrap/INDEX.md)
+
+## Persistent project knowledge
+
+The following files are the durable record shared through GitHub:
+
+- [`docs/PROJECT_DECISIONS.md`](docs/PROJECT_DECISIONS.md) — authoritative
+  architecture decisions, constraints, and critical runtime rules.
+- [`docs/CHAT_PERSISTENCE.md`](docs/CHAT_PERSISTENCE.md) — how useful chat
+  conclusions are reviewed and synchronized without committing private
+  Copilot session state.
+- [`.github/copilot-instructions.md`](.github/copilot-instructions.md) —
+  repository-wide instructions for future Copilot sessions.
+
+Raw Copilot chat UI history is not automatically synchronized by GitHub.
+Commit reviewed summaries and decisions instead of copying private editor
+storage or unfiltered transcripts.
