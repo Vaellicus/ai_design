@@ -1,11 +1,4 @@
 {
   "servers": {
-    "rhino": {
-      "type": "stdio",
-      "command": "C:\\Users\\marco\\AppData\\Roaming\\McNeel\\Rhinoceros\\ai\\bin\\rhino-mcp-router.exe",
-      "env": {
-        "RHINO_MCP_DEFAULT_VERSION": "9"
-      }
-    }
   }
 }
